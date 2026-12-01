@@ -1,0 +1,4 @@
+interface:
+  display_name: "Explainer"
+  short_description: "Explain tech as a diagram you can click and step through"
+  default_prompt: "Use $explainer to show me how a hash table works."

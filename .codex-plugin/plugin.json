@@ -1,0 +1,38 @@
+{
+  "name": "explainer",
+  "version": "1.0.0",
+  "description": "Explain something technical as a working machine you can click around in instead of a wall of text: one self-contained web page with a diagram whose parts say what they do, and a step-through. Checked before it opens. Free, local, nothing loaded from the web.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/explainer-skill",
+  "repository": "https://github.com/psabbagh/explainer-skill",
+  "license": "MIT",
+  "keywords": [
+    "explain",
+    "diagram",
+    "interactive",
+    "learning",
+    "visualization"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Explainer",
+    "shortDescription": "Explain tech as a diagram you can click and step through",
+    "longDescription": "Ask how something works. It builds one web page with a diagram of it: click any part to see what it does, press Play or Next to watch it run step by step. A check makes sure the page is one file with nothing loaded from the web before it opens in your browser. Free, local, no API keys.",
+    "developerName": "psabbagh",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/psabbagh/explainer-skill",
+    "defaultPrompt": [
+      "Show me how a hash table works.",
+      "Explain how DNS finds a website.",
+      "How does a car engine work? I don't want a wall of text."
+    ]
+  }
+}

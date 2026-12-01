@@ -1,0 +1,19 @@
+{
+  "name": "explainer",
+  "version": "1.0.0",
+  "description": "Explain something technical as a working machine you can click around in instead of a wall of text: one self-contained web page with a diagram whose parts say what they do, and a step-through. Checked before it opens. Free, local, nothing loaded from the web.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/explainer-skill",
+  "repository": "https://github.com/psabbagh/explainer-skill",
+  "license": "MIT",
+  "keywords": [
+    "explain",
+    "diagram",
+    "interactive",
+    "learning",
+    "visualization"
+  ]
+}

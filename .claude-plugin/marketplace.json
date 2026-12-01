@@ -1,0 +1,23 @@
+{
+  "name": "explainer-skill",
+  "owner": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "metadata": {
+    "description": "Explain something technical as a working machine you can click around in instead of a wall of text: one self-contained web page with a diagram whose parts say what they do, and a step-through. Checked before it opens. Free, local, nothing loaded from the web."
+  },
+  "plugins": [
+    {
+      "name": "explainer",
+      "description": "Explain something technical as a working machine you can click around in instead of a wall of text: one self-contained web page with a diagram whose parts say what they do, and a step-through. Checked before it opens. Free, local, nothing loaded from the web.",
+      "author": {
+        "name": "psabbagh",
+        "url": "https://github.com/psabbagh"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/psabbagh/explainer-skill"
+    }
+  ]
+}

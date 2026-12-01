@@ -1,0 +1,19 @@
+{
+  "title": "How DNS finds a website",
+  "intro": "Your computer only knows numbers. DNS turns a name like example.com into the number of the server that holds the site.",
+  "svg": "<svg viewBox=\"0 0 720 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"DNS lookup\"><defs><marker id=\"arr\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10z\" fill=\"#888\"/></marker></defs><g stroke=\"#888\" stroke-width=\"2\" fill=\"none\" marker-end=\"url(#arr)\"><line x1=\"130\" y1=\"150\" x2=\"240\" y2=\"150\"/><line x1=\"370\" y1=\"130\" x2=\"480\" y2=\"60\"/><line x1=\"370\" y1=\"150\" x2=\"480\" y2=\"150\"/><line x1=\"370\" y1=\"170\" x2=\"480\" y2=\"240\"/></g><g data-part=\"browser\"><rect x=\"20\" y=\"115\" width=\"110\" height=\"70\" rx=\"10\" fill=\"#cfe0ff\"/><text x=\"75\" y=\"155\" text-anchor=\"middle\">Your browser</text></g><g data-part=\"resolver\"><rect x=\"240\" y=\"115\" width=\"130\" height=\"70\" rx=\"10\" fill=\"#ffe3b3\"/><text x=\"305\" y=\"155\" text-anchor=\"middle\">Resolver</text></g><g data-part=\"root\"><rect x=\"480\" y=\"30\" width=\"200\" height=\"56\" rx=\"10\" fill=\"#dcf2dc\"/><text x=\"580\" y=\"63\" text-anchor=\"middle\">Root server</text></g><g data-part=\"tld\"><rect x=\"480\" y=\"122\" width=\"200\" height=\"56\" rx=\"10\" fill=\"#dcf2dc\"/><text x=\"580\" y=\"155\" text-anchor=\"middle\">.com server</text></g><g data-part=\"auth\"><rect x=\"480\" y=\"214\" width=\"200\" height=\"56\" rx=\"10\" fill=\"#dcf2dc\"/><text x=\"580\" y=\"247\" text-anchor=\"middle\">example.com's server</text></g></svg>",
+  "parts": {
+    "browser": {"name": "Your browser", "info": "Asks for example.com. It needs the server's number (an IP address) before it can load anything."},
+    "resolver": {"name": "Resolver", "info": "Usually run by your internet provider. It does the asking around for you and remembers answers for a while."},
+    "root": {"name": "Root server", "info": "Does not know example.com, but knows who runs every ending like .com or .org."},
+    "tld": {"name": ".com server", "info": "Knows which server is in charge of each .com name, including example.com."},
+    "auth": {"name": "example.com's server", "info": "The one that holds the real answer: the IP address of the site."}
+  },
+  "steps": [
+    {"part": "browser", "text": "You type example.com. The browser asks the resolver for its address."},
+    {"part": "root", "text": "The resolver asks a root server, which points it to the .com servers."},
+    {"part": "tld", "text": "A .com server points it to example.com's own server."},
+    {"part": "auth", "text": "That server answers with the IP address."},
+    {"parts": ["resolver", "browser"], "text": "The resolver passes the number back and keeps it, so the next lookup is instant."}
+  ]
+}
