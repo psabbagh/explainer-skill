@@ -1,6 +1,6 @@
 ---
 name: explainer
-description: Explain something technical as a working machine you can click around in instead of a wall of text. Builds one self-contained web page (no install, nothing loaded from the internet) with a diagram whose parts each say what they do when clicked, and a Play and step-through that shows how it runs, checks the page, saves it and opens it in the browser. Use when someone asks to explain, visualize or show how something works (an algorithm, a protocol, a system, an engine, a network, a piece of code, an architecture), says "explain it like a diagram", "show me how X works", "I don't get how X works", or wants an interactive explainer, even if they don't say "explainer".
+description: Use this whenever someone asks how something technical works or asks you to explain a technical idea, system, protocol, algorithm, machine, network or piece of code (for example "explain how DNS works", "how does a CPU cache work?", "explain the TLS handshake", "I don't get how X works"), even if they do not ask for a diagram. Instead of answering with a wall of text, it builds one self-contained web page (no install, nothing loaded from the internet) with a diagram whose parts say what they do when clicked and a Play and step-through that shows how it runs, checks the page, saves it and opens it in the browser.
 argument-hint: "[the thing to explain]"
 ---
 

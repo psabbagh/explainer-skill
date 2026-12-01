@@ -37,8 +37,12 @@ Then start a new Claude Code or Codex session so it picks up the skill.
 Show me how DNS finds a website.
 ```
 
-Or anything else: *How does a hash table work?*, *Explain the TLS handshake*, *How does a
-car's gearbox work?*
+Or anything else: *Show me how a hash table works*, *Explain the TLS handshake as something I
+can click around in*, *Use the explainer on how a car's gearbox works*.
+
+Start with "show me how", ask for something you can click around in, or name the explainer. In
+Claude Code, a plain "explain X" is often answered in text without it; type `/explainer` if that
+happens.
 
 ## What happens
 
